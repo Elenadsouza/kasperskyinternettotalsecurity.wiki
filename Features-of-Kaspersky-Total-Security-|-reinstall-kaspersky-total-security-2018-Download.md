@@ -86,7 +86,7 @@ Moving towards the Start screen, click the button to open the Apps view.
 You're to right-click on the empty space, on the Start screen.
 
 **Further, on the panel that views in the lower part of the screen, click All apps.**
-**Later seeing the Apps screen, right-click **[https://github.com/Elenadsouza/kasperskyinternettotalsecurity/wiki/How-to-Download-kaspersky--internet-total-security-and-install](Install Kaspersky Total Security)**.**
+**Later seeing the Apps screen, right-click **[Install Kaspersky Total Security](https://github.com/Elenadsouza/kasperskyinternettotalsecurity/wiki/How-to-Download-kaspersky--internet-total-security-and-install)**.**
 **You're to Click Uninstall on the App bar.**
 **Moreover, in the Programs and Features window, choose Kaspersky Total Security and tick Uninstall/Change.**
 **When you see the Attention! window, click on Accept.**
